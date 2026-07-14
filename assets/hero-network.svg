@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" role="img" aria-labelledby="title desc">
+<title id="title">Abstract seed-sector network</title><desc id="desc">A modern illustration of seeds, enterprises and information connected across a network.</desc>
+<defs>
+  <linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0c3b2b"/><stop offset="1" stop-color="#14824f"/></linearGradient>
+  <radialGradient id="l"><stop stop-color="#f6ff8f"/><stop offset="1" stop-color="#cce74a"/></radialGradient>
+  <filter id="s" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#0c3b2b" flood-opacity=".15"/></filter>
+</defs>
+<rect width="720" height="520" rx="38" fill="#f9fcfa"/>
+<g opacity=".22" stroke="#14824f" stroke-width="2"><path d="M78 406C168 278 230 392 316 230S489 83 650 147" fill="none"/><path d="M96 90C211 163 236 61 370 146s156 161 262 240" fill="none"/><path d="M85 257h550"/></g>
+<g fill="#14824f" opacity=".18"><circle cx="93" cy="86" r="5"/><circle cx="169" cy="142" r="5"/><circle cx="249" cy="90" r="5"/><circle cx="346" cy="169" r="5"/><circle cx="462" cy="111" r="5"/><circle cx="606" cy="161" r="5"/><circle cx="104" cy="404" r="5"/><circle cx="218" cy="350" r="5"/><circle cx="357" cy="417" r="5"/><circle cx="492" cy="338" r="5"/><circle cx="629" cy="407" r="5"/></g>
+<g filter="url(#s)">
+  <rect x="180" y="102" width="360" height="304" rx="28" fill="white" stroke="#dce6e0"/>
+  <rect x="205" y="129" width="310" height="46" rx="14" fill="#edf7f2"/>
+  <circle cx="230" cy="152" r="9" fill="#14824f"/><rect x="251" y="144" width="120" height="15" rx="7" fill="#b7d6c6"/>
+  <rect x="205" y="198" width="138" height="80" rx="18" fill="url(#g)"/>
+  <path d="M257 252c-6-34 3-50 27-56-3 25-10 42-27 56Z" fill="#cce74a"/><path d="M257 252c6-31-2-48-26-55 1 25 10 42 26 55Z" fill="#f2c94c"/>
+  <rect x="360" y="198" width="155" height="80" rx="18" fill="#fff4ca"/>
+  <rect x="382" y="220" width="93" height="12" rx="6" fill="#cfb64c"/><rect x="382" y="243" width="112" height="9" rx="4" fill="#e5d67f"/>
+  <rect x="205" y="295" width="310" height="84" rx="18" fill="#f6f3eb"/>
+  <g fill="#14824f"><rect x="228" y="338" width="19" height="21" rx="5"/><rect x="258" y="322" width="19" height="37" rx="5"/><rect x="288" y="310" width="19" height="49" rx="5"/><rect x="318" y="329" width="19" height="30" rx="5"/></g>
+  <path d="M376 347c28-35 52-18 76-40 20-18 37-20 51-12" fill="none" stroke="#e66a4e" stroke-width="7" stroke-linecap="round"/>
+</g>
+<g filter="url(#s)"><circle cx="120" cy="255" r="48" fill="url(#l)"/><path d="M121 278c-14-28-7-48 18-61-1 29-6 47-18 61Z" fill="#0c3b2b"/><path d="M121 278c10-27 2-44-20-53 1 26 7 42 20 53Z" fill="#14824f"/></g>
+<g filter="url(#s)"><circle cx="604" cy="92" r="42" fill="#f2c94c"/><path d="M584 96h40M604 76v40" stroke="#0c3b2b" stroke-width="7" stroke-linecap="round"/></g>
+<g filter="url(#s)"><circle cx="617" cy="410" r="52" fill="#0c3b2b"/><circle cx="600" cy="403" r="8" fill="#cce74a"/><circle cx="626" cy="390" r="8" fill="#cce74a"/><circle cx="634" cy="418" r="8" fill="#cce74a"/><path d="M600 403l26-13 8 28-34-15Z" fill="none" stroke="#cce74a" stroke-width="4"/></g>
+</svg>
